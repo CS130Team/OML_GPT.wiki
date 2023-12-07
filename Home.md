@@ -33,9 +33,11 @@
 
     ![Sign in](https://github.com/CS130Team/OML_GPT/blob/main/wiki_images/OML_GPT%20Signin.png?raw=true)
 
+    -    After signing in, you will be directed back to the homepage. 
+
     ## 3. Question Asking
 
-    -   After signing in, you will be directed back to the homepage. Click on the "Click Here to Start Conversation" button to ask a question.
+    -   Click on the "Click Here to Start Conversation" button to ask a question.
 
     ![Home Page Click Question](https://github.com/CS130Team/OML_GPT/blob/main/wiki_images/OML_GPT%20Click%20Question.png?raw=true)
 
