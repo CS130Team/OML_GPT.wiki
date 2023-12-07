@@ -68,11 +68,11 @@
 
     ![Click History](https://github.com/CS130Team/OML_GPT/blob/main/wiki_images/OML_GPT%20Click%20History.png?raw=true)
 
-    -   Here you can see the past questions and their associated results. 
-    -   We see the artificial intelligence question we just asked!
+    -   At the Q&A page, you can see the past questions and their associated results. 
 
     ![History](https://github.com/CS130Team/OML_GPT/blob/main/wiki_images/OML_GPT%20History.png?raw=true)
 
+    -   We see the artificial intelligence question we just asked!
     -   From here, you have two options: ask another question or go back to the homepage.
     -   Let's go back to the homepage to log out.
 
