@@ -1,6 +1,8 @@
 # Installation
 
--   To use the application, head over to (link)
+-   To use the application, first head over to the front end repo (https://github.com/CS130Team/OML_GPT_frontend) and follow the repo's instructions
+-   Then head over to the back end repo (https://github.com/CS130Team/OML_GPT_backend) and follow the repo's instructions.
+-   Run both the backend and frontend to run the application.
 
 # Use Instructions
 
