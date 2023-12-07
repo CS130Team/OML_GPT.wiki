@@ -21,7 +21,7 @@
 
     ![Sign up](https://github.com/CS130Team/OML_GPT/blob/main/wiki_images/OML_GPT%20Signup.png?raw=true)
 
-    -   If this is a first-time login, the following step for syncing your calendar is required.
+    -    You will be redirected back to the homepage.
 
     ## 2. Login
 
