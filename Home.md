@@ -1,83 +1,87 @@
 # Installation
 
--   To use the application, head over to http://www.easy-meet-w21project.com/ (it may take a bit to start if it hasn’t been accessed in a while. If the browser says the page didn't send data, try refreshing).
+-   To use the application, head over to (link)
 
 # Use Instructions
 
--   ## Primary User: Sending Invitations & sharing schedules
+-   ## Overview of features:
 
-    Log in with your Google account to sync your calendar with the application.
-    Once you’ve done that, you can send an invitation to someone.
+    User Authentication
+    Question Asking and Results
+    Question History
 
-    ## 1. Login
 
-    -   Click on the Login button on the top left corner of the page to log in with your Google account.
+    ## 1. Signup
 
-    ![login](https://github.com/CS130Team/OML_GPT/blob/main/wiki_images/OML_GPT%20Beginning%20HomePage.png?raw=true)
+    -   Click on the Sign up button on the top right corner of the page to sign up with your credentials.
 
-    -   The Google login page will pop up and ask for your google email and password to log in.
+    ![Home Page Sign up](https://github.com/CS130Team/OML_GPT/blob/main/wiki_images/OML_GPT%20Beginning%20HomePage.png?raw=true)
 
-    ![Signin with google](https://github.com/CS130Team/OML_GPT/blob/main/wiki_images/OML_GPT%20Signup.png?raw=true)
+    -   The sign up page will pop up and ask for a username and password.
+
+    ![Sign up](https://github.com/CS130Team/OML_GPT/blob/main/wiki_images/OML_GPT%20Signup.png?raw=true)
 
     -   If this is a first-time login, the following step for syncing your calendar is required.
 
-    ## 2. Sync Calendar
+    ## 2. Login
 
-    -   If this is a first-time login, it will first verify if you want to give the website permission to access your account for safety.
-    -   Since our application has not been verified by Google, we need to whitelist our users' emails on our google developer console before they can actually run the app properly.
-    -   If anyone wants to use/test our project, please reach us out using the following email to get whitelisted: easy.meet.21@gmail.com.
-    -   Keerti and Doruk's emails are whitelisted already so they are free to test our project.
-        ![test users](https://github.com/CS130Team/OML_GPT/blob/main/wiki_images/OML_GPT%20Signin.png?raw=true)
+    -   After signing up, you will have to log back in. Click on the Sign in button on the top right corner of the page to sign in with your credentials.
 
-    -   Click "Continue"
+    ![Home Page Sign in](https://github.com/CS130Team/OML_GPT/blob/main/wiki_images/OML_GPT%20Beginning%20HomePage.png?raw=true)
 
-    ![Verify App](https://github.com/CS130Team/OML_GPT/blob/main/wiki_images/OML_GPT%20Click%20Question.png?raw=true)
+    -   The sign in page will pop up and ask for a username and password.
 
-    -   Then it will ask you for permission to access your Google calendar.
-    -   Click "Allow'
+    ![Sign in](https://github.com/CS130Team/OML_GPT/blob/main/wiki_images/OML_GPT%20Signin.png?raw=true)
 
-    ![agree on access Google Calendar](https://github.com/CS130Team/OML_GPT/blob/main/wiki_images/OML_GPT%20Question.png?raw=true)
+    ## 3. Question Asking
 
-    -   Since we just need permission to access the calendar, just mark the last entry. (It should be automatically marked by default).
-    -   Click "Allow"
+    -   After signing in, you will be directed back to the homepage. Click on the "Click Here to Start Conversation" button to ask a question.
 
-    ![agree permission](https://github.com/CS130Team/OML_GPT/blob/main/wiki_images/OML_GPT%20Question%20Filled.png?raw=true)
+    ![Home Page Click Question](https://github.com/CS130Team/OML_GPT/blob/main/wiki_images/OML_GPT%20Click%20Question.png?raw=true)
 
-    -   After logging in, the following home page should show up.
-    -   Now the login becomes logout, you will be logged out if you click on it.
-    -   "Home" will direct you to the home page, which is the current page.
-    -   "My Calendar" will display the synced google calendar.
-    -   Since we did not implement cookies, the user will be logged out every time they refresh the page.
+    -   You will be prompted to ask a question in the input field.
 
-    ![Home page](https://github.com/CS130Team/OML_GPT/blob/main/wiki_images/OML_GPT%20Loading.png?raw=true)
+    ![Empty Question](https://github.com/CS130Team/OML_GPT/blob/main/wiki_images/OML_GPT%20Question.png?raw=true)
 
-    ## 3. Modify your Calendar
+    -   Here is an example question. Let's try "Give me 10 most recent paper in artificial intelligence".
 
-    -   Click on "My Calendar" to view your calendar
+    ![Filled Question](https://github.com/CS130Team/OML_GPT/blob/main/wiki_images/OML_GPT%20Question%20Filled.png?raw=true)
 
-    ![My calendar](https://github.com/CS130Team/OML_GPT/blob/main/wiki_images/OML_GPT%20Result.png?raw=true)
+    -   Click Submit Question to submit question for answering.
+    -   The result will pop up after loading for a bit.
 
-    -   The calendar will show this week's schedule by default, but you can toggle between different days/weeks/months (depends on the display form) by clicking the left/right arrow.
-    -   The calendar will display the schedule in weeks by default, but you can switch the display form to day/month by clicking the "week" on the right top corner.
-    -   "Today" will direct you to the current day/week/month (also depends on the display form).
+    ![Loading](https://github.com/CS130Team/OML_GPT/blob/main/wiki_images/OML_GPT%20Loading.png?raw=true)
 
-    ![today button](https://github.com/CS130Team/OML_GPT/blob/main/wiki_images/OML_GPT%20Click%20History.png?raw=true)
+    -   After it finishes loading, the result will be returned to you.
 
-    -   Double click on the time slot you want to add an event in.
 
-    ![calendar](https://github.com/CS130Team/OML_GPT/blob/main/wiki_images/OML_GPT%20History.png?raw=true)
+    ![Result](https://github.com/CS130Team/OML_GPT/blob/main/wiki_images/OML_GPT%20Result.png?raw=true)
 
-    -   Put down your event information and save.
-    -   You can also click on the "X" to discard the change.
+    -   From here, you have two options: ask another question or go back to the homepage.
+    -   Let's go back to the homepage for now.
 
-    ![modify events](https://github.com/CS130Team/OML_GPT/blob/main/wiki_images/OML_GPT%20Logout.png?raw=true)
+    ## 4. Q&A History
 
-    -   Add the event successfully, your event will be shown in blue.
-    -   The invitee then would see this time slot as "not available" in orange.
+    -   Click the "Click Here to Browse History" button to see past questions and their associated results.
 
-    ![add event](https://github.com/CS130Team/OML_GPT/blob/main/wiki_images/OML_GPT%20Beginning%20HomePage.png?raw=true)
+    ![Click History](https://github.com/CS130Team/OML_GPT/blob/main/wiki_images/OML_GPT%20Click%20History.png?raw=true)
 
--   ## Secondary User: Receiving Invitations & making an appointment
--   Secondary users can click the link in their email, and they’ll be directed to a page where they can see the inviter's available times without having to log in. Once they choose and fill in an available time, the inviter's calendar will be updated and the meeting will be scheduled.
+    -   Here you can see the past questions and their associated results. 
+    -   We see the artificial intelligence question we just asked!
 
-# Now your appointment is completed!
+    ![History](https://github.com/CS130Team/OML_GPT/blob/main/wiki_images/OML_GPT%20History.png?raw=true)
+
+    -   From here, you have two options: ask another question or go back to the homepage.
+    -   Let's go back to the homepage to log out.
+
+    ## 5. Log out
+
+    -   Click on the Log out button on the top right corner of the page to log out.
+
+    ![Log out](https://github.com/CS130Team/OML_GPT/blob/main/wiki_images/OML_GPT%20Logout.png?raw=true)
+
+    -   After logging out, we are directed back to the homepage where we can choose to sign up or sign in again.
+
+    ![Ending](https://github.com/CS130Team/OML_GPT/blob/main/wiki_images/OML_GPT%20Beginning%20HomePage.png?raw=true)
+
+# You have now successfully asked your first OML GPT question and navigated the application!
