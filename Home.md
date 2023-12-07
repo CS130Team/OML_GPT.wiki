@@ -6,9 +6,9 @@
 
 -   ## Overview of features:
 
-    User Authentication
-    Question Asking and Results
-    Question History
+    -    User Authentication
+    -    Question Asking and Results
+    -    Question History
 
 
     ## 1. Signup
